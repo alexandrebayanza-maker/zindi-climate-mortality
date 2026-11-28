@@ -1,0 +1,8 @@
+# Competition data (not allowed to share)
+*.csv
+
+# Python and notebook files
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.idea/
