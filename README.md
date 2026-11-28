@@ -74,7 +74,7 @@ The notebook [`notebooks/team_guide.ipynb`](notebooks/team_guide.ipynb) explains
 
 ## Credits
 
-- Team members: *(add your teammates' names and GitHub links here)*. Models 2 and 4 in `team_combined.py` are their work.
+- Team members: Josue Ngolo, Cherubin Umuragwa. Models 2 and 4 in `team_combined.py` are their work.
 - Competition and data: Zindi and the challenge organizers.
 
 ## Next steps
